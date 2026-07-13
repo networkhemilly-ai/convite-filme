@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang='pt-BR'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Convite</title><style>
+body{font-family:Arial,sans-serif;background:#111;color:#fff;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.card{max-width:500px;background:#222;padding:30px;border-radius:16px;text-align:center}
+button{padding:12px 20px;margin:10px;border:none;border-radius:30px;cursor:pointer}
+#yes{background:#ff4f8b;color:#fff}#no{background:#fff}
+</style></head><body><div class='card'><h1>🍿 Convite Especial</h1><p>Que tal assistir um filme comigo?</p><button id='yes'>🎬 Sim, quero!</button><button id='no'>🙈 Não</button><p id='msg'></p></div><script>
+const no=document.getElementById('no');const m=document.getElementById('msg');
+function move(){no.style.position='fixed';no.style.left=Math.random()*(innerWidth-120)+'px';no.style.top=Math.random()*(innerHeight-60)+'px';m.textContent='Tem certeza? 🥺';}
+no.onmouseover=move;no.onclick=move;document.getElementById('yes').onclick=()=>{document.body.innerHTML='<div style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:Arial;background:#111;color:white;text-align:center"><div><h1>❤️ AEEE!!</h1><p>Você aceitou o convite! 🍿</p></div></div>'}
+</script></body></html>
